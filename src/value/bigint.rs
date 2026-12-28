@@ -84,7 +84,7 @@ mod tests {
     #[test]
     fn test_bigint_as_i64_overflow() {
         let value = BigInt {
-            inner: BigIntOrI64::BigInt(num_bigint::BigInt::from(std::i128::MAX)),
+            inner: BigIntOrI64::BigInt(num_bigint::BigInt::from(i128::MAX)),
         };
         assert_eq!(value.as_i64(), None);
     }
@@ -93,10 +93,10 @@ mod tests {
     fn test_bigint_into_bigint() {
         for i in [
             0_i128,
-            std::i64::MAX as i128,
-            std::i64::MIN as i128,
-            std::i128::MAX,
-            std::i128::MIN,
+            i64::MAX as i128,
+            i64::MIN as i128,
+            i128::MAX,
+            i128::MIN,
         ] {
             let value = BigInt {
                 inner: BigIntOrI64::BigInt(num_bigint::BigInt::from(i)),

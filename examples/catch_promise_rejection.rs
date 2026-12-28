@@ -1,4 +1,4 @@
-use std::ffi::{c_int, c_void};
+use std::ffi::c_void;
 use std::ptr::null_mut;
 
 use quickjs_rusty::{Context, JSContext, OwnedJsValue, RawJSValue};
