@@ -5,6 +5,31 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.15.0 (2026-12-28)
+
+### Chore
+
+ - <csr-id-dfd91c22bd6d2ad4382b2fc911fcc7cdc309f2b3/> update embedded QuickJS revision
+
+### Commit Statistics
+
+<csr-read-only-do-not-edit/>
+
+ - 1 commit contributed to the release.
+ - 56 days passed between releases.
+ - 1 commit was understood as [conventional](https://www.conventionalcommits.org).
+ - 0 issues like '(#ID)' were seen in commit messages
+
+### Commit Details
+
+<csr-read-only-do-not-edit/>
+
+<details><summary>view details</summary>
+
+ * **Uncategorized**
+    - Update embedded QuickJS revision ([`dfd91c2`](https://github.com/Icemic/quickjs-rusty/commit/dfd91c22bd6d2ad4382b2fc911fcc7cdc309f2b3))
+</details>
+
 ## 0.14.0 (2026-11-02)
 
 ### New Features
@@ -15,7 +40,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <csr-read-only-do-not-edit/>
 
- - 1 commit contributed to the release.
+ - 2 commits contributed to the release.
  - 48 days passed between releases.
  - 1 commit was understood as [conventional](https://www.conventionalcommits.org).
  - 0 issues like '(#ID)' were seen in commit messages
@@ -27,6 +52,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <details><summary>view details</summary>
 
  * **Uncategorized**
+    - Release libquickjs-ng-sys v0.14.0, quickjs-rusty v0.15.0, safety bump quickjs-rusty v0.15.0 ([`430bda1`](https://github.com/Icemic/quickjs-rusty/commit/430bda164b52d34752c2ca3c039b3a691984a98c))
     - Update quickjs-ng to v0.18.0 ([`0faa889`](https://github.com/Icemic/quickjs-rusty/commit/0faa88947f7e8bb92bc9a8ea5d487bc204e4c4de))
 </details>
 

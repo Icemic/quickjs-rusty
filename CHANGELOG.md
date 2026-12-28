@@ -5,6 +5,31 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.16.0 (2026-12-28)
+
+### Chore
+
+ - <csr-id-812a408d67434680c0c9ffd4a4d8affc866a3bf6/> modernize primitive type paths and remove unused import
+
+### Commit Statistics
+
+<csr-read-only-do-not-edit/>
+
+ - 1 commit contributed to the release.
+ - 56 days passed between releases.
+ - 1 commit was understood as [conventional](https://www.conventionalcommits.org).
+ - 0 issues like '(#ID)' were seen in commit messages
+
+### Commit Details
+
+<csr-read-only-do-not-edit/>
+
+<details><summary>view details</summary>
+
+ * **Uncategorized**
+    - Modernize primitive type paths and remove unused import ([`812a408`](https://github.com/Icemic/quickjs-rusty/commit/812a408d67434680c0c9ffd4a4d8affc866a3bf6))
+</details>
+
 ## 0.15.0 (2026-11-02)
 
 ### New Features
